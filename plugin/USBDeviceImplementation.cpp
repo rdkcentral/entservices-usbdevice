@@ -55,7 +55,7 @@
 namespace WPEFramework {
 namespace Plugin {
 
-// findUsbAddressFiles
+// findUsb AddressFiles
 // Traverses the sysfs symlink chain for a block device to locate the USB busnum/devnum files.
 //
 // Parameters:
